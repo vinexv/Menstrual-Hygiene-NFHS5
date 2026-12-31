@@ -33,7 +33,7 @@ such as income are left out. The results show association, not causation.
 ## Files
 - `menstrual_data.csv`: state-level data
 - `analysis.R`: script, rebuilt from the paper's data and output
-- `Menstrual_Hygiene_Paper_corrected.pdf`: full paper
+- `Menstrual_Hygiene_Paper.pdf`: full paper
 
 ## How to run
 Keep the script and data in one folder, set it as the working directory and run:
